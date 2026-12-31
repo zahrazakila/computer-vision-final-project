@@ -1,0 +1,9 @@
+torch
+transformers
+gradio
+pandas
+numpy
+pillow
+pillow-heif
+openpyxl
+ultralytics
